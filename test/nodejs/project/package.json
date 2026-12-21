@@ -7,6 +7,6 @@
   "main": "index.js",
   "repository": "guymers/containers_by_bazel",
   "dependencies": {
-    "glob": "7.0.3"
+    "glob": "14.0.6"
   }
 }
